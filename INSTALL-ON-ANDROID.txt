@@ -1,0 +1,19 @@
+TSR NEWSROOM UPGRADE — ANDROID INSTALL
+
+This adds Pages CMS article management while keeping your current homepage design.
+
+1. In your GitHub repository, upload .pages.yml, script.js and styles.css to the repository root. Replace the existing script.js and styles.css.
+2. Upload the content folder, including content/posts/welcome.md.
+3. Open index.html in GitHub edit mode. Find and DELETE this exact line:
+   <script src="articles.js"></script>
+   Keep the line that loads script.js.
+4. Commit the changes to main.
+5. Open https://app.pagescms.org/ and sign in with the GitHub account that owns the repository.
+6. Authorize/install the Pages CMS GitHub App for this repository.
+7. Open repository volsville / The-Tennessee-Sideline-Report-. You should see Articles and a Create/New entry action.
+8. Create a story, fill in headline, date, category, author, summary, featured image and article body, then Save.
+
+ADMIN ACCESS:
+The GitHub account owner / a GitHub user with write access is a Pages CMS Manager with full admin permissions. Never share your GitHub password. Other people can be invited as collaborators. Fine-grained custom roles require Pages CMS Pro.
+
+The old articles.js is no longer used after this upgrade. The welcome article is placeholder text; replace it before treating it as real reporting.
