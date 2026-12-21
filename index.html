@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f26a21">
+  <meta name="description" content="The Tennessee Sideline Report — independent, unofficial coverage of Tennessee Volunteers athletics.">
+  <title>The Tennessee Sideline Report | Covering the Big Orange</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="topline"><div class="wrap topline-inner"><span>INDEPENDENT TENNESSEE VOLUNTEERS COVERAGE</span><span id="today-date"></span></div></div>
+  <header class="site-header">
+    <div class="wrap brand-row">
+      <a class="brand" href="./" aria-label="The Tennessee Sideline Report home">
+        <span class="brand-mark">TSR</span>
+        <span class="brand-copy"><strong>THE TENNESSEE</strong><b>SIDELINE REPORT</b><small>COVERING THE BIG ORANGE. EVERY DAY.</small></span>
+      </a>
+      <div class="header-note">YOUR DAILY<br><strong>VOLS FIX.</strong></div>
+    </div>
+    <nav class="nav">
+      <div class="wrap nav-inner">
+        <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+        <div class="nav-links" id="nav-links">
+          <a class="active" href="#latest">HOME</a>
+          <a href="#latest" data-filter="Football">FOOTBALL</a>
+          <a href="#latest" data-filter="Men's Basketball">MEN'S BASKETBALL</a>
+          <a href="#latest" data-filter="Women's Basketball">WOMEN'S BASKETBALL</a>
+          <a href="#latest" data-filter="Baseball">BASEBALL</a>
+          <a href="#latest" data-filter="Softball">SOFTBALL</a>
+          <a href="#latest" data-filter="Recruiting">RECRUITING</a>
+          <a href="#about">ABOUT</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="hero-image" role="img" aria-label="Packed college football stadium at night">
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <span class="eyebrow">THE LATEST FROM ROCKY TOP</span>
+          <h1>ALL ORANGE.<br><em>ALL THE TIME.</em></h1>
+          <p>News, perspective and conversation from every corner of Tennessee athletics.</p>
+          <a class="button button-orange" href="#latest">EXPLORE THE LATEST <span>→</span></a>
+        </div>
+        <div class="hero-stamp"><b>TSR</b><span>VOLUNTEER<br>COUNTRY</span></div>
+      </div>
+    </section>
+
+    <section class="ticker">
+      <div class="wrap ticker-inner"><span class="ticker-label">SIDELINE WATCH</span><span id="ticker-text">The latest stories from across Tennessee athletics.</span><span class="ticker-dot">●</span></div>
+    </section>
+
+    <section class="wrap content-grid" id="latest">
+      <div class="main-column">
+        <div class="section-heading"><div><span class="eyebrow orange">FROM THE SIDELINE</span><h2 id="section-title">LATEST STORIES</h2></div><span class="section-rule"></span></div>
+        <div class="filters" id="filters">
+          <button class="filter active" data-filter="All">ALL STORIES</button>
+          <button class="filter" data-filter="Football">FOOTBALL</button>
+          <button class="filter" data-filter="Men's Basketball">MEN'S BASKETBALL</button>
+          <button class="filter" data-filter="Baseball">BASEBALL</button>
+          <button class="filter" data-filter="Recruiting">RECRUITING</button>
+        </div>
+        <div class="stories" id="stories"></div>
+      </div>
+      <aside class="sidebar">
+        <div class="sidebar-card orange-card">
+          <span class="eyebrow">THE DAILY CHECK-IN</span>
+          <h3>WHAT'S HAPPENING<br>ON ROCKY TOP?</h3>
+          <p>Fresh takes, big moments and everything in between. This is your spot for the Big Orange conversation.</p>
+          <a href="#about" class="text-link">ABOUT THE REPORT <span>→</span></a>
+        </div>
+        <div class="sidebar-card">
+          <span class="eyebrow orange">COVERAGE AREAS</span>
+          <h3>ONE BIG ORANGE FAMILY.</h3>
+          <ul class="coverage-list">
+            <li>Football <span>01</span></li><li>Men's Basketball <span>02</span></li><li>Women's Basketball <span>03</span></li><li>Baseball <span>04</span></li><li>Softball <span>05</span></li><li>Recruiting <span>06</span></li><li>All Athletics <span>07</span></li>
+          </ul>
+        </div>
+        <div class="sidebar-quote"><span>“</span><p>There's nothing quite like game day in Volunteer Country.</p><b>— THE SIDELINE REPORT</b></div>
+      </aside>
+    </section>
+
+    <section class="band" id="about">
+      <div class="wrap about-inner">
+        <div><span class="eyebrow">WHO WE ARE</span><h2>INDEPENDENT VOICE.<br><em>VOLUNTEER SPIRIT.</em></h2></div>
+        <p>The Tennessee Sideline Report is an independent fan publication built for people who live and breathe Tennessee athletics. Expect original articles, opinions and conversation from across the world of the Big Orange.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <a class="brand footer-brand" href="./"><span class="brand-mark">TSR</span><span class="brand-copy"><strong>THE TENNESSEE</strong><b>SIDELINE REPORT</b><small>COVERING THE BIG ORANGE. EVERY DAY.</small></span></a>
+      <div class="footer-disclaimer">The Tennessee Sideline Report is an independent, unofficial fan publication. It is not affiliated with, endorsed by, or sponsored by the University of Tennessee or its athletics department. All opinions are those of the author.</div>
+      <span class="copyright">© <span id="year"></span> THE TENNESSEE SIDELINE REPORT</span>
+    </div>
+  </footer>
+  <script src="articles.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
